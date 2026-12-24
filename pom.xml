@@ -30,8 +30,8 @@
 
 		<kotlin.version>2.5.0</kotlin.version>
 
-		<!-- Overstyrer Spring Boot 4.1.1 sin tomcat-embed-core 11.0.24 som har kjent sårbarhet. Fjern når parent oppgraderer. -->
-		<tomcat.version>11.0.25</tomcat.version>
+		<!-- Overstyrer Tomcat-versjonen for å fikse CVE-2026-118028. Fjern når Spring Boot bruker 11.0.29 eller nyere. -->
+		<tomcat.version>11.0.29</tomcat.version>
 
 		<!-- sonar -->
 		<sonar.organization>navikt</sonar.organization>
