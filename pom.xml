@@ -6,7 +6,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.2.0</version>
+		<version>4.2.1</version>
 		<relativePath/>
 	</parent>
 
@@ -29,9 +29,6 @@
 		<argLine>-Dfile.encoding=${project.build.sourceEncoding}</argLine>
 
 		<kotlin.version>2.5.0</kotlin.version>
-
-		<!-- Overstyrer Spring Boot 4.1.1 sin tomcat-embed-core 11.0.24 som har kjent sårbarhet. Fjern når parent oppgraderer. -->
-		<tomcat.version>11.0.25</tomcat.version>
 
 		<!-- sonar -->
 		<sonar.organization>navikt</sonar.organization>
